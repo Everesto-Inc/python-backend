@@ -54,5 +54,5 @@ jobs:
 
       - name: Push image
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: Everesto-Inc/loop/stages/push-image@d288ef304e4f10102727004981f3855ba9fcccf1 # v1.0.0
+        uses: Everesto-Inc/loop/stages/push-image@4d70c4efcdad7bd522d60fe13d6c324a83fe0936 # v1.1.2
         with: { image: '${{ env.IMAGE }}', tag: '${{ steps.image.outputs.tag }}', token: '${{ secrets.GITHUB_TOKEN }}' }
