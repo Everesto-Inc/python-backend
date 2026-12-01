@@ -44,7 +44,7 @@ jobs:
         uses: Everesto-Inc/loop/stages/semgrep@d288ef304e4f10102727004981f3855ba9fcccf1 # v1.0.0
 
       - name: Quality gate (SonarQube)
-        uses: Everesto-Inc/loop/stages/sonarqube@d288ef304e4f10102727004981f3855ba9fcccf1 # v1.0.0
+        uses: Everesto-Inc/loop/stages/sonarqube@4d70c4efcdad7bd522d60fe13d6c324a83fe0936 # v1.1.2
         with: { token: '${{ secrets.SONAR_TOKEN }}' }
 
       - name: Build + scan image (Trivy)
